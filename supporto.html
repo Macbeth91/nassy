@@ -76,6 +76,14 @@
       <p>Solo verso l'indirizzo IP del NAS sulla rete di casa (per esempio <code>http://192.168.1.10</code>) o verso l'indirizzo IP Tailscale, dopo aver attivato l'opzione apposita. Per i nomi (come <code>nas.local</code> o un dominio) serve HTTPS, così la password non viaggia in chiaro.</p>
     </details>
     <details>
+      <summary>Posso salvare anche i documenti?</summary>
+      <p>Sì. In Impostazioni → Backup attiva “Backup documenti”, scegli dove salvarli sul NAS e tocca “Aggiungi cartelle sorgenti” per indicare le cartelle dell'app File. NASsy copia tutti i file che contengono, sottocartelle comprese. Se ne modifichi uno, viene copiato di nuovo.</p>
+      <ul>
+        <li>I file che si trovano <strong>solo su iCloud</strong> vanno prima scaricati sull'iPhone: nell'app File tieni premuto sulla cartella e scegli di scaricarla.</li>
+        <li>I documenti partono con NASsy aperta o quando iOS le concede tempo in background. L'invio ad app chiusa affidato a iOS 27 vale solo per foto e video.</li>
+      </ul>
+    </details>
+    <details>
       <summary>Il backup automatico non parte da solo</summary>
       <ul>
         <li>Dai a NASsy l'<strong>accesso completo</strong> alle foto (Impostazioni di iOS → NASsy → Foto).</li>
