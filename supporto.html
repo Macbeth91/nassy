@@ -43,8 +43,33 @@
       <p>Inserisci l'indirizzo del server (per esempio <code>https://cloud.esempio.it</code>) e accedi dalla pagina di Nextcloud che si apre. NASsy riceve una password per le app dedicata: la tua password principale non viene salvata.</p>
     </details>
     <details>
+      <summary>Che cos'è WebDAV?</summary>
+      <p>È un modo standard per leggere e scrivere file su un server attraverso il web, un po' come una cartella condivisa. Molti NAS lo offrono, spesso come funzione da attivare: se il tuo ce l'ha, puoi usare NASsy anche senza Nextcloud.</p>
+      <p>Per collegarti scegli “Altro NAS (WebDAV)” e inserisci l'indirizzo WebDAV del NAS, con la porta se serve, il nome utente e la password.</p>
+      <p>Alcune funzioni ci sono solo con Nextcloud: l'accesso dal browser, le persone riconosciute nelle foto, le anteprime dei video e il backup ad app chiusa affidato a iOS 27.</p>
+    </details>
+    <details>
+      <summary>Quali NAS e server WebDAV funzionano?</summary>
+      <p>NASsy è stata provata con il server WebDAV di <strong>rclone</strong>. I prossimi test in programma riguardano questi, che usano lo stesso standard e dovrebbero quindi funzionare:</p>
+      <ul>
+        <li><strong>Synology</strong>: installa “WebDAV Server” dal Centro pacchetti.</li>
+        <li><strong>QNAP</strong>: attiva WebDAV nel Pannello di controllo, tra i servizi di rete e file.</li>
+        <li><strong>TrueNAS</strong>: installa l'app WebDAV dal catalogo delle app.</li>
+        <li><strong>ownCloud</strong>: usa l'indirizzo WebDAV indicato nelle sue impostazioni.</li>
+      </ul>
+      <p>Se usi HTTPS, il certificato del NAS deve essere valido: quelli creati dal NAS stesso (“autofirmati”) di solito vengono rifiutati. Prima del backup completo fai una prova con poche foto. Se il tuo NAS funziona, o non funziona, scrivici: aggiorneremo l'elenco.</p>
+    </details>
+    <details>
       <summary>Posso fare il backup anche fuori casa?</summary>
       <p>Sì, se il server è raggiungibile da fuori: con un indirizzo pubblico in HTTPS oppure con una VPN come Tailscale. In Impostazioni del backup scegli se consentire l'invio solo in Wi-Fi o anche con la rete cellulare.</p>
+    </details>
+    <details>
+      <summary>Possono usarla anche i miei familiari?</summary>
+      <p>Sì. Installa NASsy sul loro iPhone e crea per ognuno un <strong>utente separato</strong> su Nextcloud (o sul NAS): così ciascuno vede solo le proprie foto e i propri file. Per usarla fuori casa con Tailscale, anche il loro iPhone deve avere accesso al server.</p>
+    </details>
+    <details>
+      <summary>Posso usarla su più iPhone con lo stesso utente?</summary>
+      <p>Sì, ma scegli per ogni telefono una <strong>cartella foto diversa</strong> (per esempio <code>Foto/iPhone Anna</code> e <code>Foto/iPhone lavoro</code>). Ogni telefono tiene un proprio elenco di ciò che ha salvato: con cartelle separate i backup non si mescolano.</p>
     </details>
     <details>
       <summary>Posso usare un indirizzo http:// senza HTTPS?</summary>
@@ -89,6 +114,9 @@
 
   <h2>Privacy</h2>
   <p>NASsy non raccoglie dati: leggi l'<a href="privacy.html">informativa sulla privacy</a>.</p>
+
+  <h2>Informazioni</h2>
+  <p>NASsy è sviluppata con l'aiuto dell'IA. L'IA è servita a scrivere l'app: NASsy non le invia foto, file o altri dati.</p>
 </main>
 <footer>© 2026 Raffaele · <a href="./">NASsy</a> · <a href="privacy.html">Privacy</a></footer>
 </body>
